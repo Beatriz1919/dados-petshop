@@ -1,0 +1,62 @@
+[
+    {
+        "titulo": "Ração Premium para cães",
+        "tipo": "Produto",
+        "animal": "Cães",
+        "descricao": "Alimentação completa para cães."
+    },
+    {
+        "titulo": "Ração Premium para gatos",
+        "tipo": "Produto",
+        "animal": "Gatos",
+        "descricao": "Alimentação completa para gatos."
+    },
+    {
+        "titulo": "Brinquedos para cães",
+        "tipo": "Produto",
+        "animal": "Cães",
+        "descricao": "Opções para diversão e entretenimento."
+    },
+    {
+        "titulo": "Brinquedos para gatos",
+        "tipo": "Produto",
+        "animal": "Gatos",
+        "descricao": "Opções para diversão e entretenimento."
+    },
+    {
+        "titulo": "Coleiras",
+        "tipo": "Produto",
+        "animal": "Cães e gatos",
+        "descricao": "Acessórios para pets."
+    },
+    {
+        "titulo": "Caminhas",
+        "tipo": "Produto",
+        "animal": "Cães e gatos",
+        "descricao": "Acessórios para descanso e conforto."
+    },
+    {
+        "titulo": "Banho",
+        "tipo": "Serviço",
+        "animal": "Cães e gatos",
+        "descricao": "Cuidados para deixar o pet limpo e confortável."
+    },
+    {
+        "titulo": "Tosa",
+        "tipo": "Serviço",
+        "animal": "Pets que necessitam de tosa",
+        "descricao": "Cuidados com a pelagem do pet."
+    },
+    {
+        "titulo": "Cuidados para cães",
+        "tipo": "Serviço",
+        "animal": "Cães",
+        "descricao": "Serviços pensados para o bem-estar do seu melhor amigo."
+    },
+    {
+        "titulo": "Cuidados para gatos",
+        "tipo": "Serviço",
+        "animal": "Gatos",
+        "descricao": "Atendimento cuidadoso para os nossos companheiros felinos."
+    }
+]
